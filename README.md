@@ -131,4 +131,8 @@ If you use HoneyGPT in academic work, please cite:
 
 ## License
 
-HoneyGPT is derived from Cowrie. Keep Cowrie copyright and license notices when publishing or redistributing this code.
+HoneyGPT is a derivative work of Cowrie and reuses Cowrie SSH/Telnet protocol handling, session management, filesystem emulation, and related components.
+
+The Cowrie-derived components remain under the original Cowrie BSD-3-Clause license terms. HoneyGPT-specific modifications and additions are released under the same BSD-3-Clause terms for compatibility. See [LICENSE.rst](LICENSE.rst), [NOTICE](NOTICE), and [docs/LICENSE.rst](docs/LICENSE.rst).
+
+This repository is not an official Cowrie release, and the Cowrie authors do not endorse or promote HoneyGPT unless they have given explicit prior written permission.
