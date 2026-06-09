@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Platform>
+	<Common>
+		<Page>
+			<RegStatusOpt1 tag="option;" length="198">online</RegStatusOpt1>
+			<RegStatusOpt2 tag="option;" length="198">offline</RegStatusOpt2>
+		</Page>
+		<Js></Js>
+	</Common>
+	<PlatformAccess>
+		<Page>
+			<laSpanTitle>Platform Access</laSpanTitle>
+			<laServerIpAddr tag="label;" length="150">Server IP</laServerIpAddr>
+			<laServerPort tag="label;" length="150">Server Port</laServerPort>
+			<laServerURL tag="label;" length="150">Server URL</laServerURL>
+			<laDomainName tag="label;" length="150">Domain Name</laDomainName>
+			<laPUID tag="label;" length="150">PUID</laPUID>
+			<laRegStatus tag="label;" length="150">Register Status</laRegStatus>
+			<laPuCmdPort tag="label;" length="150">PU CMD Port</laPuCmdPort>
+			<laRegUserName tag="label;" length="150">Register User Name</laRegUserName>
+			<laRegPassword tag="label;" length="150">Register Password</laRegPassword>
+			<laHeartCycle tag="label;" length="150">Heartbeat Cycle</laHeartCycle>
+			<laSelectChannel tag="label;" length="150">Select Channel</laSelectChannel>
+			<laChannelID tag="label;" length="150">Channel ID</laChannelID>
+			<laPreviewMode tag="label;" length="150">Preview Mode</laPreviewMode>
+			<laPlaybackMode tag="label;" length="150">Playback Mode</laPlaybackMode>
+			<ModeOpt1 tag="option;" length="198">TCP</ModeOpt1>
+			<ModeOpt2 tag="option;" length="198">UDP</ModeOpt2>
+			<laPuNetType tag="label;" length="150">PU Net Type</laPuNetType>
+			<laPreviewLink tag="label;" length="150">Preview Link Num</laPreviewLink>
+			<laEnableNAT tag="label;" length="150">Enable NAT</laEnableNAT>
+			<laNatRTSPMap tag="label;" length="150">RTSP Port Mapping</laNatRTSPMap>
+			<laNatRTPMap tag="label;" length="150">RTP Port Mapping</laNatRTPMap>
+			<laNatRTCPMap tag="label;" length="150">RTCP Port Mapping</laNatRTCPMap>
+			<laEnableSDK tag="label;" length="150">Enable SDK</laEnableSDK>
+			<laEnableSubStream tag="label;" length="150">Enable Sub Stream</laEnableSubStream>
+		</Page>
+		<Js></Js>
+	</PlatformAccess>
+	<NMSAccess>
+		<Page>
+			<laSpanTitle>NMS Access</laSpanTitle>
+			<laEnableNMS tag="label;" length="150">Enable NMS</laEnableNMS>
+			<laACSURL tag="label;" length="150">ACS URL</laACSURL>
+			<laACSUserName tag="label;" length="150">ACS User Name</laACSUserName>
+			<laACSPassword tag="label;" length="150">ACS Password</laACSPassword>
+			<laCPEUserName tag="label;" length="150">CPE User Name</laCPEUserName>
+			<laCPEPassword tag="label;" length="150">CPE Password</laCPEPassword>
+			<laNMSID tag="label;" length="150">NMS ID</laNMSID>
+			<laNMSHeartCycle tag="label;" length="150">NMS Heartbeat Cycle</laNMSHeartCycle>
+		</Page>
+		<Js></Js>
+	</NMSAccess>
+	<VSB>
+	   <Page>
+	   		<laSpanTitle>VSB Access</laSpanTitle>
+	   		<laEnableVSB tag="label;" length="150">Enable VSB</laEnableVSB>
+			<laVSBIpAddr tag="label;" length="150">VSB IP</laVSBIpAddr>
+			<laVSBPort tag="label;" length="150">VSB Port</laVSBPort>
+			<laVSBStatus tag="label;" length="150">VSB Status</laVSBStatus>
+	   </Page>
+	   <Js></Js>
+	</VSB>
+	<PlatReset>
+		<Page>
+			<laSpanTitle>Reset Platform</laSpanTitle>
+			<laPlatRestoreDefault>Restore platform parameters to default settings completely.</laPlatRestoreDefault>
+			<laPlatSimpleRestore>Restore platform parameters to default settings simply.</laPlatSimpleRestore>
+			<btnPlatReset>Default</btnPlatReset>
+			<btnPlatSimpleReset>Restore</btnPlatSimpleReset>
+		</Page>
+		<Js>
+			<jsPlatRestoreDefault>Device maybe reboot automatically after restoring. Continue?</jsPlatRestoreDefault>
+		</Js>
+	</PlatReset>
+</Platform>
+

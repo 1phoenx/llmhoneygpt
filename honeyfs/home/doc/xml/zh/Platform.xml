@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Platform>
+	<Common>
+		<Page>
+			<RegStatusOpt1 tag="option;" length="198">在线</RegStatusOpt1>
+			<RegStatusOpt2 tag="option;" length="198">不在线</RegStatusOpt2>
+		</Page>
+		<Js></Js>
+	</Common>
+	<PlatformAccess>
+		<Page>
+			<laSpanTitle>平台接入参数</laSpanTitle>
+			<laServerIpAddr tag="label;" length="150">接入服务器IP</laServerIpAddr>
+			<laServerPort tag="label;" length="150">接入服务器Port</laServerPort>
+			<laServerURL tag="label;" length="150">接入服务器URL</laServerURL>
+			<laDomainName tag="label;" length="150">域名</laDomainName>
+			<laPUID tag="label;" length="150">设备ID</laPUID>
+			<laRegStatus tag="label;" length="150">注册状态</laRegStatus>
+			<laPuCmdPort tag="label;" length="150">设备监听端口</laPuCmdPort>
+			<laRegUserName tag="label;" length="150">注册用户名</laRegUserName>
+			<laRegPassword tag="label;" length="150">注册密码</laRegPassword>
+			<laHeartCycle tag="label;" length="150">设备心跳周期</laHeartCycle>
+			<laSelectChannel tag="label;" length="150">选择通道</laSelectChannel>
+			<laChannelID tag="label;" length="150">通道ID</laChannelID>
+			<laPreviewMode tag="label;" length="150">预览模式</laPreviewMode>
+			<laPlaybackMode tag="label;" length="150">回放模式</laPlaybackMode>
+			<ModeOpt1 tag="option;" length="198">TCP</ModeOpt1>
+			<ModeOpt2 tag="option;" length="198">UDP</ModeOpt2>
+			<laPuNetType tag="label;" length="150">设备网络类型</laPuNetType>
+			<laPreviewLink tag="label;" length="150">预览连接数</laPreviewLink>
+			<laEnableNAT tag="label;" length="150">开启NAT</laEnableNAT>
+			<laNatRTSPMap tag="label;" length="150">RTSP端口映射</laNatRTSPMap>
+			<laNatRTPMap tag="label;" length="150">RTP端口映射</laNatRTPMap>
+			<laNatRTCPMap tag="label;" length="150">RTCP端口映射</laNatRTCPMap>
+			<laEnableSDK tag="label;" length="150">开启SDK</laEnableSDK>
+			<laEnableSubStream tag="label;" length="150">开启辅码流</laEnableSubStream>
+		</Page>
+		<Js></Js>
+	</PlatformAccess>
+	<NMSAccess>
+		<Page>
+			<laSpanTitle>网管接入参数</laSpanTitle>
+			<laEnableNMS tag="label;" length="150">启用网管</laEnableNMS>
+			<laACSURL tag="label;" length="150">ACS URL</laACSURL>
+			<laACSUserName tag="label;" length="150">ACS用户名</laACSUserName>
+			<laACSPassword tag="label;" length="150">ACS密码</laACSPassword>
+			<laCPEUserName tag="label;" length="150">CPE用户名</laCPEUserName>
+			<laCPEPassword tag="label;" length="150">CPE密码</laCPEPassword>
+			<laNMSID tag="label;" length="150">网管ID</laNMSID>
+			<laNMSHeartCycle tag="label;" length="150">网管心跳周期</laNMSHeartCycle>
+		</Page>
+		<Js></Js>
+	</NMSAccess>
+	<VSB>
+	   <Page>
+	   		<laSpanTitle>VSB参数</laSpanTitle>
+	   		<laEnableVSB tag="label;" length="150">启用VSB</laEnableVSB>
+			<laVSBIpAddr tag="label;" length="150">VSB地址</laVSBIpAddr>
+			<laVSBPort tag="label;" length="150">VSB端口号</laVSBPort>
+			<laVSBStatus tag="label;" length="150">VSB状态</laVSBStatus>
+	   </Page>
+	   <Js></Js>
+	</VSB>
+	<PlatReset>
+		<Page>
+			<laSpanTitle>恢复平台默认参数</laSpanTitle>
+			<laPlatRestoreDefault>完全恢复平台默认参数。</laPlatRestoreDefault>
+			<laPlatSimpleRestore>简单恢复平台默认参数。</laPlatSimpleRestore>
+			<btnPlatReset>完全恢复</btnPlatReset>
+			<btnPlatSimpleReset>简单恢复</btnPlatSimpleReset>
+		</Page>
+		<Js>
+			<jsPlatRestoreDefault>恢复默认参数后设备可能会自动重启，确定恢复?</jsPlatRestoreDefault>
+		</Js>
+	</PlatReset>
+</Platform>
+

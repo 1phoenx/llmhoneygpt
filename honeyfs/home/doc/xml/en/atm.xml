@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<ATM>
+	<Common>
+		<Page></Page>
+		<Js></Js>
+	</Common>
+	<ATMSettings>
+		<Page>
+			<laEnableATM>ATM function is valid.</laEnableATM>
+			<laInputMode>Input Mode</laInputMode>
+			<laAtmType>ATM Type</laAtmType>
+			<laPacketAnalysis>Packet Analysis</laPacketAnalysis>
+			<laTransaction>Transaction Information</laTransaction>
+			<laTriggerChannel>Trigger Channel</laTriggerChannel>
+			<laEnableTimeDelay>Enable Time Delay</laEnableTimeDelay>
+			<laDelayTime>Delay Time</laDelayTime>
+			<laLength>Length</laLength>
+			<laLocation>Location</laLocation>
+			<laOverlayPosition>Overlay Position</laOverlayPosition>
+			<laFixedOffset>Fixed Offset</laFixedOffset>
+			<laTokenOffset>Token Offset</laTokenOffset>
+			<laTokenValue>Token Value</laTokenValue>
+			<laTimes>Times</laTimes>
+			<laExtraCharacterLen>Extra Character Len</laExtraCharacterLen>
+			<laFixed>Fixed</laFixed>
+			<laVariable>Variable</laVariable>
+			<laFixedLength>Fixed Length</laFixedLength>
+			<laMinLength>Min Length</laMinLength>
+			<laMaxLength>Max Length</laMaxLength>
+			<laTerminationCharacter>Termination Character</laTerminationCharacter>
+			<laLengthNum>Length</laLengthNum>
+			<laPosition>Position</laPosition>
+			<laNone>None</laNone>
+			<laXaxis>X-axis</laXaxis>
+			<laYaxis>Y-axis</laYaxis>
+			<laPrefix>Prefix</laPrefix>
+			<laActionCode>Action Code</laActionCode>
+			<laDataPacketIdentifier>Data Packet Identifier</laDataPacketIdentifier>
+			<laStartIdentifier>Start Identifier</laStartIdentifier>
+			<laStopIdentifier>Stop Identifier</laStopIdentifier>
+			<laDataPacketFilter>Data Packet Filter</laDataPacketFilter>
+			<laTextFilter>Text Filter</laTextFilter>
+			<laTextPosition>Position</laTextPosition>
+			<opNetworkInterception>Network Interception</opNetworkInterception>
+			<opNetworkProtocol>Network Protocol</opNetworkProtocol>
+			<opSerialListening>Serial Listening</opSerialListening>
+			<opSerialProtocols>Serial Protocols</opSerialProtocols>
+			<opCardNo>Card No.</opCardNo>
+			<opTransaction>Transaction</opTransaction>
+			<opTransactionAmount>Transaction Amount</opTransactionAmount>
+			<opTransactionNo>Transaction No.</opTransactionNo>
+			<opInsertCard>Insert Card</opInsertCard>
+			<opOutCard>Out Card</opOutCard>
+			<opOverlay>Overlay</opOverlay>
+			<opSearch>Search</opSearch>
+			<opWithdraw>Withdraw</opWithdraw>
+			<opDeposit>Deposit</opDeposit>
+			<opChangePassword>Change Password</opChangePassword>
+			<opTransfer>Transfer</opTransfer>
+		</Page>
+		<Js></Js>
+	</ATMSettings>
+</ATM>

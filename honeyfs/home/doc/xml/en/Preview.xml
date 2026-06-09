@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<Preview>
+	<Page>
+		<title>Live View</title>
+		<voiceTalk>Start Two-way Audio</voiceTalk>
+		<StopvoiceTalk>Stop Two-way Audio</StopvoiceTalk>
+		<laLight>Light</laLight>
+		<laOneKeyFocus>Auxiliary Focus</laOneKeyFocus>
+		<laPTZ tag="label;" length="22">PTZ</laPTZ>
+		<laVideoEffect tag="label;">Video parameters</laVideoEffect>
+		<Patrol>Patrol</Patrol>
+		<laTrack>Path</laTrack>
+		<laPatrolTime tag="label;" length="75">Patrol duration</laPatrolTime>
+		<laPatrolSpeed tag="label;" length="75">Patrol Speed</laPatrolSpeed>
+		<laAddPatrolPath tag="label;">Add Patrol Path</laAddPatrolPath>
+		<laModifyPatrolPath tag="label;">Modify Patrol Path</laModifyPatrolPath>
+		<raVideoParamMode1>standard</raVideoParamMode1>
+		<raVideoParamMode2>indoor</raVideoParamMode2>
+		<raVideoParamMode3>outdoor</raVideoParamMode3>
+		<raVideoParamMode4>dimLight</raVideoParamMode4>
+		<laNoiseReduce>Denoising</laNoiseReduce>
+		<laFisheyeMode>Fisheye View</laFisheyeMode>
+		<laPreviewModeName>Live View Mode</laPreviewModeName>
+		<laPanoramaMode>Panorama View</laPanoramaMode>
+		<laFisheye3PTZMode>1 Fisheye+3 PTZ</laFisheye3PTZMode>
+		<laPanorama3PTZMode>1 Panorama+3 PTZ</laPanorama3PTZMode>
+		<laPTZ4>4 PTZ Views</laPTZ4>
+		<laChanTitleName>Camera</laChanTitleName>
+    </Page>
+	<Js>
+		<stoppreview>Stop Live View</stoppreview>
+		<recordfailed>Recording failed.</recordfailed>
+		<stoprecord>Stop Recording</stoprecord>
+		<jsSetVideoParam>Failed to set video parameters.</jsSetVideoParam>
+		<jsNetError>Operation failed or no permission.</jsNetError>
+		<VoiceTalkFailed>Using two-way audio failed.</VoiceTalkFailed>
+		<ChooseTalkChan>Please select a voice channel.</ChooseTalkChan>
+		<jsRecordSucc>Recording succeeded.</jsRecordSucc>
+		<jsRecordAllSucc>All Record succeeded.</jsRecordAllSucc>
+		<Start>Start</Start>
+		<StartSave>Start recording</StartSave>
+		<StopSave>Stop recording</StopSave>
+		<Start3DZoom>Start 3D Zoom</Start3DZoom>
+		<Stop3DZoom>Stop 3D Zoom</Stop3DZoom>
+		<StartManualTrack>Start Manual Tracking</StartManualTrack>
+		<StopManualTrack>Stop Manual Tracking</StopManualTrack>
+        <jsFishModeTips>The view under this live view mode cannot be edited. If you want to customize view, you can select the customized view.</jsFishModeTips>
+		<jsNoStreamSecret>The stream is encrypted.  Please go to the Local Configuration interface to set the Encryption Key and restart live view.</jsNoStreamSecret>
+	</Js>
+	<General>
+		<geStopAllViewing>Stop All Live View</geStopAllViewing>
+	</General>
+</Preview>
+

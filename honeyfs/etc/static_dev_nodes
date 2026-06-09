@@ -1,0 +1,13 @@
+#! /bin/sh
+#echo "create static device nodes under /dev dir"
+[ -e /dev/ptmx ] || /bin/mknod -m 666 /dev/ptmx c 5 2 
+[ -e /dev/console ] || /bin/mknod -m 660 /dev/console c 5 1 
+[ -e /dev/core ]    || /bin/mknod -m 660 /dev/core c 1 6
+[ -e /dev/dsp ]     || /bin/mknod -m 660 /dev/dsp c 14 3
+[ -e /dev/eeprom ]  || /bin/mknod -m 660 /dev/eeprom c 240 0
+[ -e /dev/edma ]  || /bin/mknod -m 660 /dev/edma c 244 0
+[ -e /dev/hikio ]   || /bin/mknod -m 660 /dev/hikio c 253 0
+[ -e /dev/iop ]     || /bin/mknod -m 660 /dev/iop c 241 0
+[ -e /dev/mixer ]   || /bin/mknod -m 660 /dev/mixer c 14 0
+[ -e /dev/tty0 ]    || /bin/mknod -m 660 /dev/tty0 c 4 0
+[ -e /dev/ttyS1 ]    || /bin/mknod -m 660 /dev/ttyS1 c 4 65

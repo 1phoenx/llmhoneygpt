@@ -1,0 +1,494 @@
+body 
+{ 
+    width:100%;
+	height:100%;
+	overflow:hidden; 
+	z-index:0;
+	position:absolute;
+	top:0;
+	left:0;
+}
+/*************************************************
+                 预览左侧模块 begin
+*************************************************/
+.contentleft
+{ 
+	z-index:0;
+}
+/*************************************************
+                 视频顶部工具栏 begin
+*************************************************/
+.toptoolbar
+{
+    height:34px;
+	margin:0 auto;
+	background-color:#F0F0F0;
+}
+.size4to3over
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 2px;	
+	cursor:pointer;	
+	background:url(../images/public/fixed_sel.gif);		
+}
+.size4to3out
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 2px;	
+	cursor:pointer;	
+	background:url(../images/public/fixed.gif);	
+}
+.size16to9over
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;	
+	cursor:pointer;	
+	background:url(../images/public/size16to9_sel.gif);	
+}
+.size16to9out
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;	
+	cursor:pointer;	
+	background:url(../images/public/size16to9.gif);
+}
+.originalover
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;
+	cursor:pointer;
+	background:url(../images/public/original_sel.gif);
+}
+.originalout
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;
+	cursor:pointer;	
+	background:url(../images/public/original.gif);
+}
+.sizeautoover
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;	
+	cursor:pointer;	
+	background:url(../images/public/sizeauto_sel.gif);
+}
+.sizeautoout
+{
+	float:left;
+	width:29px;
+	height:26px;
+	margin:4px 0 0 0;	
+	cursor:pointer;	
+	background:url(../images/public/sizeauto.gif);
+}
+.substreamover
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;	
+	margin:7px 0 0 1px;	
+	cursor:pointer;	
+	background:url(../images/public/substream_sel.gif);
+}
+.substreamout
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;		
+	margin:7px 0 0 1px;
+	cursor:pointer;	
+	background:url(../images/public/substream.gif);  
+}
+.mainstreamover
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;	
+	margin:7px 0 0 0;
+	cursor:pointer;	
+	background:url(../images/public/mainstream_sel.gif);
+}
+.mainstreamout
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;		
+	margin:7px 0 0 0;
+	cursor:pointer;	
+	background:url(../images/public/mainstream.gif);
+}
+.thirdstreamover
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;	
+	margin:7px 0 0 0;
+	cursor:pointer;	
+	background:url(../images/public/thirdstream_sel.gif);
+}
+.thirdstreamout
+{
+	float:left;
+	width:74px;
+	height:20px;
+	line-height:20px;
+	text-align:center;
+	color:#000000;		
+	margin:7px 0 0 0;
+	cursor:pointer;	
+	background:url(../images/public/thirdstream.gif) repeat-x;
+}
+.ptzshowout
+{
+	float:right;
+	width:47px;
+	height:26px;	
+	margin:4px 2px 0 0;
+	cursor:pointer;	
+	background:url(../images/public/ptzshow.gif);
+}
+.ptzhideout
+{
+	float:right;
+	width:47px;
+	height:26px;	
+	margin:4px 2px 0 0;
+	cursor:pointer;	
+	background:url(../images/public/ptzhide.gif);
+}
+.labelhidden
+{
+	_width:150px;
+	max-width:150px;
+	word-break:keep-all;
+	text-overflow:ellipsis;
+	overflow:hidden;
+	white-space:nowrap;
+}
+.switchselect
+{
+	float:left;
+	/*display:none;*/
+	margin-top:7px;
+	margin-left:3px;
+}
+/*************************************************
+                 视频顶部工具栏 end
+*************************************************/
+.mainplugin
+{
+    position: relative;
+	height:576px;
+	width:938px;
+	margin:0 auto;
+	overflow:hidden;  /*兼容ie6，ie6高度改变无法生效*/
+}
+/*************************************************
+                 视频底部工具栏 begin
+*************************************************/
+.toolbar
+{
+	position:relative;
+	height:43px; 
+	background:url(../images/playback/toolbar.gif) repeat-x;
+	margin:0 auto;
+}
+.btnmouseout
+{
+	float:left;
+	width:32px;
+	height:28px;
+	margin:7px 0 0 2px;
+	cursor:pointer;
+    background:url(../images/playback/buttonbg.gif) no-repeat;
+}
+.btnmouseover
+{
+	float:left;
+	width:32px;
+	height:28px;
+	margin:7px 0 0 2px;
+	cursor:pointer;    
+	background:url(../images/playback/buttonbgon.gif) no-repeat;
+}
+.toolbarleft
+{
+   float:left;
+   width:151px;
+   margin-left:1px; 
+}
+.play
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/playback/play.gif) no-repeat;
+}
+.stoprealplay
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;	
+	background:url(../images/playback/stop.gif) no-repeat;
+}
+.volumemouseout
+{
+	float:left;
+	width:115px;
+	height:28px;
+	cursor:pointer;
+	margin:7px 0 0 2px;
+	text-align:center;	
+	background:url(../images/playback/volumebg.gif);
+}
+.volumemouseover
+{
+	float:left;
+	width:115px;
+	height:28px;
+	cursor:pointer;
+	margin:7px 0 0 2px;
+	text-align:center;	
+	background:url(../images/playback/volumebgon.gif);	
+}
+.closesound
+{
+	float:left;
+	width:23px;
+	height:18px;
+	margin:4px 0 0 5px;
+	background:url(../images/playback/closesound.gif);	
+}
+.opensound
+{
+	float:left;
+	width:23px;
+	height:18px;
+	margin:4px 0 0 5px;
+	background:url(../images/playback/opensound.gif);	
+}
+.sounddisable
+{
+	float:left;
+	width:23px;
+	height:18px;
+	margin:4px 0 0 5px;
+	background:url(../images/playback/soundDis.gif);
+}
+.previewtips
+{
+    display:none; 
+	position:absolute; 
+	top:0px; 
+	left:155px; 
+	height:43px; 
+	line-height:43px; 
+	color:#008000;
+}
+.toolbarright
+{
+   float:right;
+   margin-right:3px;
+}
+.voiceoff
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/speak.gif) no-repeat;
+}
+.voiceon
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;	
+	background:url(../images/public/speakSel.gif) no-repeat;	
+}
+.voicedisable
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;	
+	background:url(../images/public/speakDis.gif) no-repeat;	
+}
+.capture
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/playback/capture.gif) no-repeat;
+}
+.capturedisable
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/playback/captureDis.gif) no-repeat;
+}
+.startrecord
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/startRecord.gif) no-repeat;	
+}
+.stoprecord
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;	
+	background:url(../images/public/stopRecord.gif) no-repeat;
+}
+.recorddisable
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;	
+	background:url(../images/public/recordDis.gif) no-repeat;	
+}
+.imageslider1 
+{ 
+    margin-top:12px;
+	padding:0; 
+	height:6px; 
+	width:73px; 
+	background-image:url("../images/playback/scrollvol.gif"); 
+    background-repeat:no-repeat;
+}
+.imageBar2    
+{ 
+	margin-top:8px;
+	padding:0; 
+	height:13px; 
+	width:10px; 
+	background-image:url("../images/playback/speedvol.gif"); 
+	background-repeat:no-repeat;
+}
+.Start3DZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/3D.gif) no-repeat;
+}
+.Stop3DZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/3D_sel.gif) no-repeat;
+}
+.dis3DZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/3D_dis.gif) no-repeat;
+}
+.StartEZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/enlarge_default.gif) no-repeat;
+}
+.StopEZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/enlarge_close.gif) no-repeat;
+}
+.disEZoom
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/enlarge_disable.gif) no-repeat;
+}
+.StartMTrack
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/ManualTracking.gif) no-repeat;
+}
+.StopMTrack
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/ManualTrackingSel.gif) no-repeat;
+}
+.disMTrack
+{
+	width:23px;
+	height:18px;
+	margin:4px 5px 6px 4px;
+	background:url(../images/public/ManualTrackingDis.gif) no-repeat;
+}
+/*************************************************
+                 视频底部工具栏 end
+*************************************************/
+/*************************************************
+                 弹出框样式 begin
+*************************************************/
+#simplemodal-overlay 
+{
+    filter:Alpha(opacity=60);
+	background-color:#D2D2D2; 
+	cursor:auto; 
+	width:800px;
+}
+#simplemodal-container 
+{
+	position:absolute;
+	bottom:0px;
+	right:0px;
+	height:100%;
+	width:100%;
+}
+/*************************************************
+                 弹出框样式 end
+*************************************************/
+
+/*************************************************
+                 预览右侧模块 begin
+*************************************************/
+.contentright
+{ 
+    float:right;
+	width:218px; 
+	height:100%;
+	z-index:0;
+}

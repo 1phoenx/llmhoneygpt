@@ -1,0 +1,23 @@
+services:
+  honeygpt:
+    container_name: honeygpt
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: honeygpt:latest
+    environment:
+      STDOUT: "yes"
+      HONEYGPT_JSON_LOG_DIR: /cowrie/cowrie-git/var/json
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      OPENAI_TIMEOUT: ${OPENAI_TIMEOUT:-10}
+      dst_host: ${dst_host:-}
+    network_mode: host
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ${HONEYGPT_JSON_LOG_DIR:-./var/json}:/cowrie/cowrie-git/var/json
+      - ${COWRIE_LOG_DIR:-./var/log/cowrie}:/cowrie/cowrie-git/var/log/cowrie
+      - ${COWRIE_TTY_DIR:-./var/lib/cowrie/tty}:/cowrie/cowrie-git/var/lib/cowrie/tty
+      - ${HONEYGPT_ETC_DIR:-./etc}:/cowrie/cowrie-git/etc
+    restart: unless-stopped

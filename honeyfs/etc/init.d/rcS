@@ -1,0 +1,16 @@
+#! /bin/sh
+
+/bin/mount -t proc proc /proc
+/bin/mount -t sysfs sysfs /sys
+/bin/mount -t ramfs ramfs /home
+
+#/bin/echo "config & start udev ..."
+#/bin/mount -t tmpfs mdev /dev
+#/bin/mkdir -p /dev/pts
+#/bin/mount -t devpts devpts /dev/pts
+
+#/bin/echo "/sbin/mdev" > /proc/sys/kernel/hotplug
+#/sbin/mdev -s
+#/bin/echo "done."
+
+/etc/S_udev
