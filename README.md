@@ -1,6 +1,6 @@
 # 🍯 HoneyGPT — An LLM-Powered SSH/Telnet Honeypot
 
-> **Turn a static honeypot into an attacker that thinks.** HoneyGPT extends [Cowrie](https://github.com/cowrie/cowrie) with large language models so the terminal *generates* believable, stateful responses instead of replaying hard-coded ones — breaking the long-standing trade-off between **flexibility, interaction depth, and deceptive realism**.
+> **Turn a static honeypot into an attacker that thinks.** HoneyGPT extends [Cowrie](https://github.com/cowrie/cowrie) with large language models that **analyze each attacker's intent in real time** and **generate terminal responses tailored to it** — keeping intruders engaged longer while logging every move for analysis. It is the first honeypot to **break the trilemma** of flexibility, interaction depth, and deceptive realism *at once*, and does so at **low cost** through a hybrid emulated/LLM strategy.
 
 [![Paper - Computer Networks 2026](https://img.shields.io/badge/Paper-Computer%20Networks%202026-b31b1b.svg)](https://doi.org/10.1016/j.comnet.2026.112223)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.comnet.2026.112223-1f6feb.svg)](https://doi.org/10.1016/j.comnet.2026.112223)
@@ -27,17 +27,34 @@ HoneyGPT reframes terminal interaction as an **LLM-driven question–answer proc
 
 ## 🔑 Highlights
 
-- **Stateful deception** — tracks system state across a whole session, so `mkdir x` → `ls` → `cd x` stay consistent like a real shell.
-- **Prompt Manager (the core contribution)** — turns each attacker command into a structured prompt and parses output, system-state changes, and an impact score.
-- **Question Enhancement + Memory Pruning** — chain-of-thought strategies that keep long, noisy attacker sessions coherent while controlling context-window cost.
-- **Hybrid deployment** — routes simple/deterministic commands to cached or emulated responses; only novel, high-value sequences hit the LLM, keeping cost and rate pressure low.
-- **Validated in the wild** — deployed alongside Cowrie for **three months** of real attacker traffic (see [Field Results](#-field-results)).
-- **Drop-in** — runs as a single Docker container on the familiar Cowrie SSH/Telnet ports.
+- **Breaks the honeypot trilemma** — flexibility, interaction depth, *and* deceptive realism at the same time, instead of trading one for another (the paper's central result).
+- **Real-time intent analysis + structured logging** — for every command, the Prompt Manager infers the resulting system-state change and an **impact score**, writing intent/state to JSON logs ready for ATT&CK-style threat analysis. HoneyGPT doesn't just *answer* attackers — it *understands and records* what they are trying to do.
+- **Intent-tailored responses** — generates terminal output that *caters to the attacker's goal*, keeping the deception convincing across an entire session.
+- **Prolonged engagement** — a system-state register plus memory pruning keep long, multi-step attack sequences coherent, luring attackers deeper and capturing richer attack traces.
+- **Low-cost, fast responses** — a hybrid emulated/LLM strategy serves simple or cached commands cheaply and bounds model latency, so only novel, high-value sequences ever reach the LLM.
+- **Under the hood** — a **Prompt Manager** with **Question Enhancement** (decompose each command into output / state-change / impact) and **Memory Pruning** (decay + prune low-impact history) makes all of the above hold within the context window.
+- **Validated in the wild** — 3-month live deployment alongside Cowrie (see [Field Results](#-field-results)); drop-in single Docker container on the usual Cowrie SSH/Telnet ports.
+
+## 🆚 How HoneyGPT Differs from Other LLM Honeypots
+
+A wave of recent work simply pipes attacker commands to an LLM and returns whatever it produces. That works for a few commands and then breaks down. HoneyGPT is engineered for *real, long, adversarial sessions*:
+
+| | Typical "LLM-in-the-shell" honeypots | **HoneyGPT** |
+|---|---|---|
+| **Session consistency** | Drift & contradictions over long sessions (the model forgets prior state) | **System-state register + Memory Pruning** keep state coherent across many commands |
+| **Attacker intent** | Generate output only | **Analyzes intent + assigns an impact score per command**, logged for threat intel |
+| **Cost & latency** | One LLM call per command — expensive, slow, rate-limited | **Hybrid strategy** — cache/emulate the cheap commands; only novel ones hit the LLM |
+| **Prompting** | Single-shot prompt | **Question Enhancement** (CoT decomposition into output / state-change / impact) |
+| **Protocol & safety** | Often raw LLM wrappers | Built on **Cowrie**'s hardened SSH/Telnet substrate — isolation & scalability preserved |
+| **Evidence** | Demos / short tests | **Baseline replay + 3-month real-world deployment** |
+
+In short: others make the shell *talk*; HoneyGPT makes it *stay believable, understand the attacker, and scale affordably*.
 
 ## 📑 Table of Contents
 
 - [Why HoneyGPT?](#-why-honeygpt)
 - [Highlights](#-highlights)
+- [How HoneyGPT Differs from Other LLM Honeypots](#-how-honeygpt-differs-from-other-llm-honeypots)
 - [How It Works](#-how-it-works)
 - [Quick Start (Docker)](#-quick-start-docker)
 - [Configuration](#-configuration)
