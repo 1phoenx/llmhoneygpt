@@ -182,7 +182,6 @@ HoneyGPT is part of a broader line of work on **LLM/Agent security and AI-for-Se
 
 - **HoneyGPT** — *Breaking the trilemma in honeypots with large language models*, Computer Networks 2026.
 - **Next-Generation Honeypot Data Analysis** — *Unveiling Evolving Threats*, SRDS 2025 (CCF-B).
-- **RAG/Agent resource-consumption attacks & runtime defense** — research on retrieval/agent abuse and lightweight runtime constraints (under submission).
 
 ## 🔒 Security Notice
 
