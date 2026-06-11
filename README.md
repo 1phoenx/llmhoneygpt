@@ -1,6 +1,6 @@
 # 🍯 HoneyGPT — An LLM-Powered SSH/Telnet Honeypot
 
-> **Turn a static honeypot into an attacker that thinks.** HoneyGPT extends [Cowrie](https://github.com/cowrie/cowrie) with large language models that **analyze each attacker's intent in real time** and **generate terminal responses tailored to it** — keeping intruders engaged longer while logging every move for analysis. It is the first honeypot to **break the trilemma** of flexibility, interaction depth, and deceptive realism *at once*, and does so at **low cost** through a hybrid emulated/LLM strategy.
+> **Turn a static honeypot into a catcher that thinks.** HoneyGPT extends [Cowrie](https://github.com/cowrie/cowrie) with large language models that **analyze each attacker's intent in real time** and **generate terminal responses tailored to it** — keeping intruders engaged longer while logging every move for analysis. It is the first honeypot to **break the trilemma** of flexibility, interaction depth, and deceptive realism *at once*, and does so at **low cost** through a hybrid emulated/LLM strategy.
 
 [![Paper - Computer Networks 2026](https://img.shields.io/badge/Paper-Computer%20Networks%202026-b31b1b.svg)](https://doi.org/10.1016/j.comnet.2026.112223)
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.comnet.2026.112223-1f6feb.svg)](https://doi.org/10.1016/j.comnet.2026.112223)
