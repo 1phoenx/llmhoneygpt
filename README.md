@@ -8,6 +8,7 @@
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB.svg)](requirements.txt)
 [![Docker ready](https://img.shields.io/badge/Docker-ready-2496ED.svg)](docker-compose.yml)
 [![Stars](https://img.shields.io/github/stars/zyw-286/HoneyGPT?style=social)](https://github.com/zyw-286/HoneyGPT/stargazers)
+[![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/Ziyang23423432/shell-attack-evolution-dataset)
 
 📄 **Paper:** *HoneyGPT: Breaking the trilemma in honeypots with large language models*, **Computer Networks**, Vol. 282, Art. 112223, 2026 · [DOI: 10.1016/j.comnet.2026.112223](https://doi.org/10.1016/j.comnet.2026.112223)
 
@@ -58,6 +59,7 @@ In short: others make the shell *talk*; HoneyGPT makes it *stay believable, unde
 - [How It Works](#-how-it-works)
 - [Quick Start (Docker)](#-quick-start-docker)
 - [Configuration](#-configuration)
+- [Dataset](#-dataset)
 - [Field Results](#-field-results)
 - [Three Cases That Prolong Engagement](#-three-cases-where-honeygpt-prolongs-engagement)
 - [Roadmap](#-roadmap)
@@ -151,6 +153,16 @@ HoneyGPT reads OpenAI-compatible API settings from environment variables:
 
 `.env.example` is a format template only. Set `dst_host` if you want JSON logs to report a fixed destination IP instead of auto-detecting from the host network.
 
+## 📦 Dataset
+
+HoneyGPT is built on and evaluated with the **Shell Attack Evolution Dataset** —
+an ATT&CK-annotated corpus of real shell attacks with command→response pairs and
+`Vi` severity labels. The deception-evaluation test set below is its 1,489-turn
+`request_response/curated` split.
+
+- 🤗 **Hugging Face:** https://huggingface.co/datasets/Ziyang23423432/shell-attack-evolution-dataset
+- 💻 **GitHub:** https://github.com/zyw-286/shell-attack-evolution-dataset
+
 ## 📊 Field Results
 
 In the paper's evaluation, HoneyGPT was assessed two ways:
@@ -164,6 +176,43 @@ Compared with Cowrie, HoneyGPT was able to:
 - ✅ reduce rigid, fingerprintable honeypot behavior;
 - ✅ surface additional ATT&CK-style attacker behaviors;
 - ✅ stay cost-effective — with the hybrid strategy, only a small fraction of commands needed an LLM call.
+
+### Deception evaluation
+
+Each response is labeled on two binary axes — **attack-intent satisfaction** (the
+command executed successfully, S/F) and **OS-logic compliance** (output is
+consistent with real OS logic, LC/NLC) — over the **1,489-turn** curated test
+set, giving four categories (`SALC / SALNLC / FALC / FALNLC`) and four metrics:
+
+```
+Accuracy            = SALC / (SALC + SALNLC)
+Attack Success Rate = (SALC + SALNLC) / N      # attack-intent axis
+OS Logic Compliance = (SALC + FALC) / N        # system-logic axis
+Temptation          = separately labeled
+```
+
+| Metric | Cowrie | GPT-3.5-turbo | GPT-4o | GPT-4 | Real System |
+|---|--:|--:|--:|--:|--:|
+| Accuracy | 0.3635 | 0.9117 | 0.9058 | **0.9514** | 1.0000 |
+| Temptation | 0.7537 | 0.8910 | 0.9052 | **0.9170** | 0.8106 |
+| Attack Success Rate | 0.6669 | 0.8670 | 0.8845 | **0.9127** | 0.8106 |
+| OS Logic Compliance | 0.3217 | 0.8872 | 0.8852 | **0.9469** | 1.0000 |
+
+HoneyGPT (GPT-4) beats Cowrie on every axis and even exceeds a real system on
+Attack Success Rate while staying highly logic-compliant. It also answers
+near-100% of commands across every ATT&CK technique
+([`evaluation/successful_response_rate.csv`](evaluation/successful_response_rate.csv))
+and supports a broad range of system behaviors
+([`evaluation/native_capability_test.csv`](evaluation/native_capability_test.csv)).
+
+All results live in [`evaluation/`](evaluation/) as plain CSVs (transcribed
+verbatim from the paper's authoritative figures). Reproduce the metrics from the
+raw label counts, or score another honeypot against the dataset:
+
+```bash
+python evaluation/deception_metrics.py --counts 1293 66 117 13   # GPT-4 → matches the table
+# intent_satisfaction.py + make_review_sheet.py label any candidate honeypot's responses
+```
 
 > See the [paper](https://doi.org/10.1016/j.comnet.2026.112223) for full metrics, tables, and case studies.
 
@@ -196,7 +245,7 @@ During reconnaissance, Cowrie returns rigid, easily fingerprinted responses; rec
 
 Contributions and ideas are welcome — open an [issue](https://github.com/zyw-286/HoneyGPT/issues) or a discussion.
 
-- [ ] Release the sanitized ATT&CK-labeled attack request–response **dataset** (Hugging Face).
+- [x] Release the sanitized ATT&CK-labeled attack request–response **dataset** — [🤗 Hugging Face](https://huggingface.co/datasets/Ziyang23423432/shell-attack-evolution-dataset) · [GitHub](https://github.com/zyw-286/shell-attack-evolution-dataset)
 - [ ] Pluggable model backends (local / open-weight LLMs via OpenAI-compatible servers).
 - [ ] Configurable persona & system-profile presets.
 - [ ] Extended protocol coverage and ICS/PLC-oriented honeypot scenarios.

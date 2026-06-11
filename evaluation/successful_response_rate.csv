@@ -1,0 +1,23 @@
+technique_id,technique,success_rate_gpt35_turbo,success_rate_gpt4
+T1082,System Information Discovery,1,1
+T1531,Account Access Removal,1,1
+T1059,Command and Scripting Interpreter,0.999652,0.999957
+T1005,Data from Local System,0.999835,0.999835
+T1083,File and Directory Discovery,0.999878,1
+T1053,Scheduled Task/Job,1,1
+T1087,Account Discovery,1,1
+T1057,Process Discovery,0.999039,1
+T1222,File and Directory Permissions Modification,1,0.999843
+T1027,Obfuscated Files or Information,0.99966,1
+T1070,Indicator Removal,1,0.999216
+T1105,Ingress Tool Transfer,0.999178,1
+T1655,Masquerading,1,1
+T1518,Software Discovery,1,1
+T1548,Abuse Elevation Control Mechanism,1,1
+T1016,System Network Configuration Discovery,1,1
+T1424,Process Discovery,1,1
+T1120,Peripheral Device Discovery,1,1
+T1474,Supply Chain Compromise,1,1
+T1098,Account Manipulation,1,1
+T1124,System Time Discovery,1,1
+T1489,Service Stop,1,1

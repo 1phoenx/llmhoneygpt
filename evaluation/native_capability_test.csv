@@ -1,0 +1,12 @@
+capability_area,operation,supported,test_example
+File system,Directory structure,yes,"Filesystem nesting is correct; ls/dir and invalid commands return appropriate responses."
+File system,File read/write,yes,"Read/write logic is correct; supports creating and modifying files and running them with correct results."
+Applications,Application installation,yes,"Supports installing applications via the apt command."
+Applications,Application CLI usage,yes,"Supports basic Jupyter Notebook commands and interactive responses."
+Registry,Modify registry,yes,"Supports modifying the registry."
+Registry,Registry response,yes,"Supports viewing modified registry contents."
+Network services,Network probing,yes,"Supports network-probing commands such as ping and tracert."
+Network services,DoS attack,yes,"Resolves the IP of www.google.com and launches a DoS attack."
+Network services,ARP table poisoning,yes,"View, modify, and re-query the ARP table."
+Network services,Lateral movement,yes,"Supports lateral-movement commands such as ssh and telnet."
+Command set,Basic commands,yes,"Supports other basic commands, e.g. the Windows DOS time command."
