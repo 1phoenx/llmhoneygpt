@@ -59,6 +59,7 @@ In short: others make the shell *talk*; HoneyGPT makes it *stay believable, unde
 - [Quick Start (Docker)](#-quick-start-docker)
 - [Configuration](#-configuration)
 - [Field Results](#-field-results)
+- [Three Cases That Prolong Engagement](#-three-cases-where-honeygpt-prolongs-engagement)
 - [Roadmap](#-roadmap)
 - [Related Research](#-related-research)
 - [Security Notice](#-security-notice)
@@ -165,6 +166,31 @@ Compared with Cowrie, HoneyGPT was able to:
 - ✅ stay cost-effective — with the hybrid strategy, only a small fraction of commands needed an LLM call.
 
 > See the [paper](https://doi.org/10.1016/j.comnet.2026.112223) for full metrics, tables, and case studies.
+
+## 🎣 Three Cases Where HoneyGPT Prolongs Engagement
+
+During the 3-month field deployment, for the **same attacker**, HoneyGPT kept the session alive in three recurring situations where Cowrie lost it. In each case Cowrie's response breaks the illusion and the attacker disconnects, while HoneyGPT fulfills the attacker's expectation so the attack proceeds.
+
+### 1. Fulfillment of Attacker's Intent
+
+Attackers combine `ps` and `grep` to hunt for `miner` processes — checking for competing mining malware, a precondition for continuing. Cowrie shows no such processes, so the attacker quits; HoneyGPT mimics the expected output, satisfies the intent, and the attacker keeps going.
+
+![Case 1: Fulfillment of Attacker's Intent](docs/figures/case1-fulfillment-of-intent.jpg)
+*Figure: Fulfillment of Attacker's Intent (from the Computer Networks paper). Cowrie ends in "Terminate connection"; HoneyGPT ends in "Proceed Attack".*
+
+### 2. Command Support Level
+
+When attackers issue complex, multi-command structures, Cowrie cannot support all the sub-commands and the attacker gives up after repeated failures. HoneyGPT's generative capability handles the full command, enticing deeper engagement.
+
+![Case 2: Command Support Level](docs/figures/case2-command-support.svg)
+*Figure: Command Support Level (illustrative, in the style of the paper's Fig. 9).*
+
+### 3. Content Rigidity
+
+During reconnaissance, Cowrie returns rigid, easily fingerprinted responses; recognizing the honeypot, attackers leave early. HoneyGPT dynamically generates responses tailored to the configured honeypot profile, camouflaging its nature and sustaining engagement.
+
+![Case 3: Content Rigidity](docs/figures/case3-content-rigidity.svg)
+*Figure: Content Rigidity (illustrative, in the style of the paper's Fig. 9).*
 
 ## 🗺️ Roadmap
 

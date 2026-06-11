@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 560" font-family="Segoe UI, Arial, sans-serif">
+<rect width="2000" height="560" fill="white"/>
+<text x="120" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#1f2937" text-anchor="middle" dominant-baseline="middle">Attacker</text>
+<text x="1880" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#1f2937" text-anchor="middle" dominant-baseline="middle">Honeypot</text>
+<polygon points="235,72 865,72 865,51 905,95 865,139 865,118 235,118" fill="#2E6FDB"/>
+<text x="570" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">1. Send complex multi-command</text>
+<polygon points="1085,72 1715,72 1715,51 1755,95 1715,139 1715,118 1085,118" fill="#2E6FDB"/>
+<text x="1420" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">1. Send complex multi-command</text>
+<polygon points="905,192 275,192 275,171 235,215 275,259 275,238 905,238" fill="#E8821E"/>
+<text x="570" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">C2. Unsupported sub-commands</text>
+<polygon points="235,312 865,312 865,291 905,335 865,379 865,358 235,358" fill="#E0301E"/>
+<text x="570" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">C3. Terminate connection</text>
+<polygon points="1755,192 1125,192 1125,171 1085,215 1125,259 1125,238 1755,238" fill="#4CAF2F"/>
+<text x="1420" y="215" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">H2. Full command output</text>
+<polygon points="1085,312 1715,312 1715,291 1755,335 1715,379 1715,358 1085,358" fill="#2E6FDB"/>
+<text x="1420" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="bold" fill="white" text-anchor="middle" dominant-baseline="middle">H3. Proceed Attack</text>
+<path d="M 235 400 L 235 414 L 556 414 L 570 430 L 584 414 L 905 414 L 905 400" fill="none" stroke="#1f2937" stroke-width="4"/><text x="570" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#1f2937" text-anchor="middle" dominant-baseline="middle">Cowrie</text>
+<path d="M 1085 400 L 1085 414 L 1406 414 L 1420 430 L 1434 414 L 1755 414 L 1755 400" fill="none" stroke="#1f2937" stroke-width="4"/><text x="1420" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="bold" fill="#1f2937" text-anchor="middle" dominant-baseline="middle">HoneyGPT</text>
+</svg>
