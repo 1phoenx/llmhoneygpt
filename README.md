@@ -1,3 +1,5 @@
+**毕业设计 · [HoneyGPT 基线论文与本机复现说明](baseline/README.md)**
+
 # 🍯 HoneyGPT — An LLM-Powered SSH/Telnet Honeypot
 
 > **Turn a static honeypot into a catcher that thinks.** HoneyGPT extends [Cowrie](https://github.com/cowrie/cowrie) with large language models that **analyze each attacker's intent in real time** and **generate terminal responses tailored to it** — keeping intruders engaged longer while logging every move for analysis. It is the first honeypot to **break the trilemma** of flexibility, interaction depth, and deceptive realism *at once*, and does so at **low cost** through a hybrid emulated/LLM strategy.
