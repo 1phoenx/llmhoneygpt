@@ -28,6 +28,10 @@ cp -n baseline/loopback.cfg etc/cowrie.cfg
 PYTHONPATH=src ../.honey-env/bin/python baseline/check.py
 ```
 
-脚本检查 uname 缓存、模拟模型返回的 JSON 解析、127.0.0.1:22222 的 SSH 标识，随后关闭服务。未验证完整登录、真实模型质量或论文统计指标。测试不需要 API 密钥。
+脚本检查 uname 缓存、模拟模型返回的 JSON 解析、127.0.0.1:22222 的 SSH 标识，随后关闭服务。真实模型质量及论文统计指标需另行验证。测试不需要 API 密钥。
 
 与基线的差异包括修复示例文本损坏的 UTF-8、兼容单层包装的缓存记录、使用 Python 字节构造代替 Twisted 私有接口。本机依赖单独记录，原版 requirements.txt 保留。以上修复应作为后续实验的共同基础。
+
+## 本机离线 SSH 会话测试
+
+在仓库根目录执行 `bash baseline/offline.sh`。需要 sshpass 和 OpenSSH。脚本禁用模型 API 环境变量，使用本机回环配置，登录测试终端并核验缓存命令 uname 返回 Linux，随后关闭服务。运行记录在 var/run/offline.log 和 var/run/offline.out，交互事件在 var/json。仅用于本机验证，不对外开放。

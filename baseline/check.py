@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as tmp:
     print("Mock model OK")
     if Path("etc/cowrie.cfg").read_bytes() != Path("baseline/loopback.cfg").read_bytes():
         sys.exit("Expected loopback configuration")
-    server = subprocess.Popen([str(Path(sys.executable).with_name("twistd")), "-n", "--pidfile=", "cowrie"])
+    server = subprocess.Popen([sys.executable, str(Path(sys.executable).with_name("twistd")), "-n", "--pidfile=", "cowrie"])
     try:
         for _ in range(80):
             if server.poll() is not None:
